@@ -1,0 +1,46 @@
+h1{ 
+
+
+}
+
+.cajalogo {
+  background-color: #c0ca33; 
+  display: flex;             /* Activa el modo flex */
+  flex-direction: column;    /* Alinea los elementos en vertical (imagen arriba, texto abajo) */
+  justify-content: center;   /* Centra el contenido verticalmente */
+  align-items: center;       /* Centra el contenido horizontalmente */
+  min-height: 300px;         /* Ajusta la altura*/
+  padding: 20px;
+   
+}
+
+
+.logo{
+    width: 250px;             
+    height: auto;
+    margin-bottom: 10px;
+   
+
+}
+
+#textologo {
+    color: rgb(0, 179, 255);
+    font-size: 34px;
+}
+
+#menuPpal {
+    background-color: aquamarine;
+    padding: 7px;
+    box-shadow: 5px 5px 15px 5px black;
+}
+#menuPpal li {
+    display: inline-block;
+    list-style: none;
+    padding:10px;
+}
+#menuPpal a 
+{
+
+    text-decoration: none;
+    color: rgb(233, 24, 17);
+}
