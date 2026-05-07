@@ -1,28 +1,31 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rana Venenosa Teñida</title>
-   <link rel="stylesheet" href="css/estilosPropios.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilosPropios.css">
 
 </head>
+
 <body>
 
     <header>
         <div id="fondocabeza">
-            
+
             <center>
-            <div class="cajalogo">
-                <img src="Imagenes/Rana venenosa teñida.jpg" alt="Rana Dendrobates"
-                
-                width="300px" class="logo">
+                <div class="cajalogo">
+                    <img src="Imagenes/Rana venenosa teñida.jpg" alt="Rana Dendrobates" width="300px" class="logo">
 
-                <div id="textologo"><strong>
-                AIPC - Asociación</strong>
+                    <div id="textologo" class="fontdiner-swanky-regular">
+                        <strong>AIPC - Asociación</strong>
+                    </div>
+
                 </div>
-
-            </div>
             </center>
 
         </div>
@@ -33,133 +36,203 @@
                 <li><a href="#"> video</a></li>
                 <li><a href="#"> audio</a></li>
             </ul>
-
         </nav>
-
     </header>
 
-    <h1>Rana venenosa teñida</h1>
 
-    <div class="Menu-container">
-        <div class="Tabs">
-            <button onclick="mostrarContenido('info1')">Hábitat</button>
-            <button onclick="mostrarContenido('info2')">Toxicidad</button>
-            <button onclick="mostrarContenido('info3')">Conservación</button>
+    <main>
+        <!--Seccion-->
+
+        <section id="seccion1">
+
+            <div id="contVideo">
+                <video src="Video/INCREÍBLE esta RANA puede MATARTE con SOLO TOCARLA..mp4" id="videoPpal"
+                    controls></video>
+            </div>
+
+            <div id="textoPpal">
+                <h1>Rana venenosa teñida</h1>
+                <p class="parraItalica">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit similique
+                    reiciendis
+                    pariatur a, sed quas iste quo ab accusamus asperiores neque voluptates ut alias, voluptas totam
+                    dolore?
+                    Incidunt, totam at!</p>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit similique reiciendis pariatur a, sed
+                    quas iste
+                    quo ab accusamus asperiores neque voluptates ut alias, voluptas totam dolore? Incidunt, totam at!
+                </p>
+
+                <h3> Sub titulo </h3>
+
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit similique reiciendis pariatur a, sed
+                    quas iste
+                    quo ab accusamus asperiores neque voluptates ut alias, voluptas totam dolore? Incidunt, totam at!
+                </p>
+                <ul>
+                    <li><b>Nombre Común:</b> Teñir ranas venenosas</li>
+                    <li><b>Nombre científico:</b> Dendrobates tinctorius</li>
+                    <li><b>Tipo:</b> Anfibios</li>
+                    <li><b>Dieta:</b> Insectívoro</li>
+                    <li><b>Tamaño:</b> De una a dos pulgadas</li>
+                </ul>
+
+            </div>
+
+
+        </section>
+
+        <!--Seccion-->>
+        <section id="seccion2">
+
+            <div id="serv">
+                <img src="Imagenes/Rana venenosa teñida.jpg" alt="Rana Dendrobates" class="Fotografia">
+
+            </div>
+            <div id="serv">
+                <img src="Imagenes/Rana venenosa teñida.jpg" alt="Rana Dendrobates" class="Fotografia">
+
+            </div>
+            <div id="serv">
+                <img src="Imagenes/Rana venenosa teñida.jpg" alt="Rana Dendrobates" class="Fotografia">
+
+            </div>
+
+        </section>
+
+        <!--Seccion-->>
+        <section id="seccion3">
+
+            <div id="contenedorFormulario">
+                <form action="" method="">
+
+
+                    <label form="nombre1">NOMBRE</label>
+                    <input type="text" name="nombre1" id="nombre1">
+
+                    <br>
+
+                    <label form="Identificacion">IDENTIFICACION:</label>
+                    <input type="number">
+
+                    <br>
+                    <label form="Correo Electronico">Correo Electronico</label>
+                    <input type="email">
+
+                    <br>
+
+                    <label form="">Contraseña</label>
+                    <input type="password">
+
+                    <br>
+                    <label form="">Genero</label>
+                    <br>
+                    <label for="masculino1">Masculino</label>
+                    <input type="radio" name="genero" id="masculino1">
+                    <br>
+                    <label for="femenino1">Femenino</label>
+                    <input type="radio" name="genero" id="femenino1">
+                    <br>
+                    <label for="otro">Otro</label>
+                    <input type="radio" name="genero" id="otro">
+                    <br>
+
+                    <label>¿Que opina usted sobre las ranas manchadas?</label>
+                    <textarea name="textoRanas" id="textoRanas"></textarea>
+                    <br>
+
+                    <label for="paisResiden">Pais</label>
+                    <select name="paisResiden" id="paisResiden">
+                        <option value="0">-- SELENCCIONE --</option>
+                        <option value="1">Colombia</option>
+                        <option value="2">Venezuela</option>
+                        <option value="3">Peru</option>
+                    </select>
+
+                    <br>
+                    <input type="submit" value="Guardar Datos">
+                </form>
+
+            </div>
+
+            <div id="contenedorTabla">
+
+                <caption>Especies en latino America</caption>
+
+                <table border=3 width="500pxn" style="background-color: rgb(171, 209, 209); padding: 10px;">
+
+
+                    <thead>
+                        <tr>
+                            <th>Pais</th>
+                            <th>Items</th>
+                            <th>Foto</th>
+                            <th>Especie</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td colspan="2">
+                                <center>CARACTERISTICAS</center>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2"> Colombia</td>
+                            <td>1</td>
+                            <td> <img src="Imagenes/Teñida 2.jpg" width="200"> </td>
+                            <td>Especie 1</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td> <img src="Imagenes/Teñida 3.jpg" width="200"> </td>
+                            <td>Especie 2</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <footer>
+
+        <div id="contenedorUbicacion">
+            <lu>
+                <li>LEnguaje de bajo nivel</li>
+                <li>LEnguaje de alto nivel</li>
+            </lu>
+
         </div>
 
-        <div id="info1" class="contenido active">Viven en los bosques tropicales de la región de las Guayanas y el norte de Brasil.</div>
-        <div id="info2" class="contenido">Su piel secreta alcaloides venenosos que paralizan a los depredadores.</div>
-        <div id="info3" class="contenido">Enfrentan riesgos debido a la tala y el cambio climático.</div>
-    </div>
+        <div id="contenedorRedes">
 
-    <img src="Imagenes/Rana venenosa teñida.jpg" alt="Rana Dendrobates">
-        <h4>Esta información pertenece a:</h4>
-            <a href="https://www.nationalgeographic.com/animals/amphibians/facts/dyeing-poison-frog">
-            National Geographic - Dyeing Poison Frog
-            </a>
+            <div></div>
+            <div></div>
+            <div></div>
+
+            <div>
+                <h3>Escucha su sonido:</h3>
+                <audio controls src="Audio/Sapos  som  - Frogs sound -  Sonido de ranas.mp3"></audio>
+
+            </div>
+        </div>
+
+    </footer>
+
+
+
+    <h4>Esta información pertenece a:</h4>
+    <a href="https://www.nationalgeographic.com/animals/amphibians/facts/dyeing-poison-frog">
+        National Geographic - Dyeing Poison Frog
+    </a>
     <h2>Ficha Técnica</h2>
-    <ul>
-        <li><b>Nombre Común:</b> Teñir ranas venenosas</li>
-        <li><b>Nombre científico:</b> Dendrobates tinctorius</li>
-        <li><b>Tipo:</b> Anfibios</li>
-        <li><b>Dieta:</b> Insectívoro</li>
-        <li><b>Tamaño:</b> De una a dos pulgadas</li>
-    </ul>
-
-        <h3>Observa este video para mas informacion relacionado con las ranas venenosas</h3>
-
-    <video src="Video/INCREÍBLE esta RANA puede MATARTE con SOLO TOCARLA..mp4" controls></video>
-
-    <h3>Escucha su sonido:</h3>
-    <audio controls src="Audio/Sapos  som  - Frogs sound -  Sonido de ranas.mp3"></audio>
-
-    <table border = 3 width="500pxn" style="background-color: rgb(171, 209, 209); padding: 10px;" >
-        <caption>Especies en latino America</caption>
-
-        <thead >
-            <tr>
-                <th>Pais</th>
-                <th>Items</th>
-                <th>Foto</th>
-                <th>Especie</th>
-             </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td></td>
-                <td></td>
-                <td colspan="2"><center>CARACTERISTICAS</center></td>
-            </tr>
-            <tr>
-                <td rowspan="2"> Colombia</td>
-                <td>1</td>
-                <td> <img src="Imagenes/Teñida 2.jpg" width ="200"> </td>
-                <td>Especie 1</td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td> <img src="Imagenes/Teñida 3.jpg" width="200"> </td>
-                <td>Especie 2</td>
-            </tr>
-        </tbody>
-    </table>
-
-      <br>
-        <br>
-
-        <form action="" method="">
-
-
-            <label form="nombre1">NOMBRE</label>
-            <input type="text" name="nombre1" id="nombre1">
-
-            <br>
-
-            <label form="Identificacion">IDENTIFICACION:</label>
-            <input type="number">
-
-            <br>
-            <label form="Correo Electronico">Correo Electronico</label>
-            <input type="email">
-
-            <br>
-
-            <label form="">Contraseña</label>
-            <input type="password">
-
-            <br>
-            <label form="">Genero</label>
-            <br>
-            <label for="masculino1">Masculino</label>
-            <input type="radio" name="genero" id="masculino1">
-            <br>
-            <label for="femenino1">Femenino</label>
-            <input type="radio" name="genero" id="femenino1">
-            <br>
-            <label for="otro">Otro</label>
-            <input type="radio" name="genero" id="otro">
-            <br>
-            
-            <label>¿Que opina usted sobre las ranas manchadas?</label>
-            <textarea name="textoRanas" id="textoRanas"></textarea>
-            <br>
-
-            <label for="paisResiden">Pais</label>
-            <select name="paisResiden" id="paisResiden">
-            <option value="0">-- SELENCCIONE --</option>
-            <option value="1">Colombia</option>
-            <option value="2">Venezuela</option>
-            <option value="3">Peru</option>
-            </select>
-
-            <br>
-            <input type="submit" value="Guardar Datos">
-
-
-
-
-    </form>
-
 
 </body>
+
 </html>

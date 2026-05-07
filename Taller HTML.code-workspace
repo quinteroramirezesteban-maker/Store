@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Taller momento 1 miercoles"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Taller momento 1 miercoles"
+	}
+}
